@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discord
+    url: https://discord.com/
+    about: Chat with the community and the dev team. (Update this link.)
+  - name: 🗣️ Community forums (Discourse)
+    url: https://example.com/
+    about: Longer discussions, guides, and announcements. (Update this link.)

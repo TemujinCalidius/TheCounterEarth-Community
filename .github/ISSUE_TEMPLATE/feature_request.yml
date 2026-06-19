@@ -1,0 +1,24 @@
+name: 💡 Feature request / suggestion
+description: Suggest an idea or improvement for the game
+title: "[Suggestion]: "
+labels: ["enhancement", "community"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Got an idea for **The Counter Earth**? We'd love to hear it. Please search existing
+        suggestions first.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+      description: Describe the feature or change you'd like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would this make the game better?
+      description: What problem does it solve, or how would you use it?
+    validations:
+      required: false

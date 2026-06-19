@@ -1,0 +1,47 @@
+name: 🐛 Bug report
+description: Something in the game isn't working right
+title: "[Bug]: "
+labels: ["bug", "community"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **The Counter Earth**! Please search existing issues first
+        so we don't get duplicates.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Do ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen instead?
+    validations:
+      required: false
+  - type: input
+    id: roblox-username
+    attributes:
+      label: Roblox username (optional)
+      description: Helps us look into your session if we need to.
+    validations:
+      required: false
+  - type: input
+    id: when
+    attributes:
+      label: Roughly when did this happen? (optional)
+      placeholder: e.g. "today around 3pm AEST"
+    validations:
+      required: false
