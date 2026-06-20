@@ -14,9 +14,9 @@ Use this repo to:
 
 ## Find us
 
-- 🎮 **Play The Counter Earth** — <!-- TODO: Roblox experience link -->
-- 💬 **Discord** — <!-- TODO: invite link -->
-- 🗣️ **Community forums (Discourse)** — <!-- TODO: forum link -->
+- 🎮 **Play The Counter Earth** — https://thecounterearth.com
+- 💬 **Discord** — https://discor.gg/24ffNM9GvC
+- 🗣️ **Community forums (Discourse)** — https://forum.thecounterearth.com
 
 Please **search existing issues** before opening a new one, and keep it friendly — assume good
 intent and be constructive. 💚
